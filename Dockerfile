@@ -57,7 +57,7 @@ RUN apt-get update \
     && rm /tmp/nodesource-setup.sh \
     && rm -rf /var/lib/apt/lists/*
 
-ARG DSH_VERSION=0.3.0-alpha.1
+ARG DSH_VERSION=0.3.0-rc.1
 
 RUN npm i -g pnpm@11 "@deepseek-ai/dsh@${DSH_VERSION}"
 
